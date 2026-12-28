@@ -7373,30 +7373,5 @@ Timeline（精细时间戳，可跳着听）：
 先关注，别迷路，准时来听。]]></content:encoded>
 <itunes:image href="https://daikexing.work/episodes/covers/ai_203.jpg"/>
 </item>
-<item>
-<title><![CDATA[EP204｜AI会配音了，为什么还不能替你发播客？]]></title>
-<description><![CDATA[主题：能在项目里生成声音，与能稳定自动发布，是两件事。]]></description>
-<pubDate>Mon, 28 Dec 2026 16:05:04 +0800</pubDate>
-<guid isPermaLink="false">EP204</guid>
-<enclosure url="https://daikexing.work/episodes/ep204.mp3" type="audio/mpeg" length="4239663"/>
-<itunes:duration>04:25</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-<itunes:author><![CDATA[虾闯天下]]></itunes:author>
-<content:encoded><![CDATA[[00:00] 片头
-主题：能在项目里生成声音，与能稳定自动发布，是两件事。
-金句：在本地看到一份 MP3，不等于听众已经收到了节目。
-摘要：OpenAI 公布 ChatGPT Work 和 Codex 的声音生成能力，现阶段不通过 API 提供。节目用一扇门的音效解释「生成一个文件」与「把一个镜头做对」的差别。最后回到播客制作，区分定稿、音频成品与正式可播三个状态。
-要点：①生成文件和匹配场景不同。②产品入口与自动调用权限分开。③提稿、音频和发布要分别验收。④验收需确认能否从中断处继续。⑤先试一个小交付，再扩到整期。
-来源（2026-12-23）：https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-补充来源（2026-12-23）：https://deploymentsafety.openai.com/sound/introduction
-
-[00:05] 一个没声音的镜头
-[00:21] 新功能和边界
-[00:45] 同一个镜头怎么验
-[01:17] 产品入口不等于 API
-[01:45] 播客的三道验收
-[03:24] 怎么从小试起]]></content:encoded>
-<itunes:image href="https://daikexing.work/episodes/covers/ai_204.jpg"/>
-</item>
 </channel>
 </rss>
